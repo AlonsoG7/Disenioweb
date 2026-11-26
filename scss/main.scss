@@ -1,0 +1,6 @@
+// Hoja principal: SASS compila este archivo en styles.css (un único CSS para toda la web)
+// npm run sass
+@use "bootstrap";   // 1. Bootstrap con los colores de PixelVault
+@use "base";        // 2. Estilos originales de la web (prácticas 3, 5 y 7)
+@use "tienda";      // 3. Catálogo, ficha de producto y footer
+@use "cuenta";      // 4. Práctica 4: registro, login, pago y modal

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Portada de IRON ARENA">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#1c1917"/></linearGradient></defs>
+  <rect width="300" height="400" fill="url(#g)"/>
+  <circle cx="150" cy="190" r="95" fill="none" stroke="#fb923c" stroke-width="8"/><path d="M95 240 L150 120 L205 240" fill="none" stroke="#fde68a" stroke-width="12" stroke-linejoin="round"/><path d="M100 160 L200 220 M200 160 L100 220" stroke="#e7e5e4" stroke-width="10" stroke-linecap="round"/>
+  <rect y="330" width="300" height="70" fill="#000" opacity=".45"/>
+  <text x="150" y="360" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="700" font-size="28" fill="#fff" letter-spacing="2">IRON</text>
+  <text x="150" y="388" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="600" font-size="18" fill="#fb923c" letter-spacing="5">ARENA</text>
+  <text x="14" y="26" font-family="Arial,sans-serif" font-weight="700" font-size="12" fill="#fff" opacity=".8">PIXELVAULT</text>
+</svg>

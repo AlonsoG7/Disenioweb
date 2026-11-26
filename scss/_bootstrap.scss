@@ -1,0 +1,38 @@
+// Bootstrap con los colores de PixelVault.
+// Cambiamos las variables del tema ANTES de importar Bootstrap.
+@use "variables" as v;
+
+// Colores principales del tema
+$primary: v.$primary;     // violeta PixelVault (antes azul)
+$secondary: v.$muted;
+$success: v.$ok;
+$info: #22d3ee;
+$warning: v.$star;
+$danger: #ef4444;
+$dark: v.$dark;
+
+// Tipografía y bordes
+$font-family-sans-serif: "Poppins", sans-serif;
+$headings-font-weight: 700;
+$headings-color: v.$white;
+$border-radius: .5rem;
+$border-radius-lg: v.$radius;
+
+// Modo oscuro (<html data-bs-theme="dark">)
+$body-bg-dark: v.$dark;
+$body-color-dark: v.$text;
+$body-secondary-color-dark: v.$muted;
+$body-secondary-bg-dark: v.$panel;
+$body-tertiary-bg-dark: v.$dark-2;
+$border-color-dark: v.$border;
+$link-color-dark: v.$primary-light;
+$link-hover-color-dark: v.$primary-soft;
+
+// Componentes
+$card-bg: v.$panel;
+$modal-content-bg: v.$panel;
+$accordion-bg: v.$panel;
+$list-group-bg: v.$panel;
+$input-bg: v.$dark;
+
+@import "bootstrap/scss/bootstrap";

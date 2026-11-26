@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Portada de GALAXY TACTICS">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#020617"/></linearGradient></defs>
+  <rect width="300" height="400" fill="url(#g)"/>
+  <circle cx="210" cy="110" r="45" fill="#7c3aed"/><ellipse cx="210" cy="110" rx="80" ry="14" fill="none" stroke="#c4b5fd" stroke-width="4"/><path d="M70 250 l40 -70 l40 70 l-40 -20 Z" fill="#22d3ee"/><circle cx="60" cy="80" r="3" fill="#fff"/><circle cx="120" cy="140" r="2" fill="#fff"/><circle cx="250" cy="220" r="3" fill="#fff"/>
+  <rect y="330" width="300" height="70" fill="#000" opacity=".45"/>
+  <text x="150" y="360" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="700" font-size="28" fill="#fff" letter-spacing="2">GALAXY</text>
+  <text x="150" y="388" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="600" font-size="18" fill="#22d3ee" letter-spacing="5">TACTICS</text>
+  <text x="14" y="26" font-family="Arial,sans-serif" font-weight="700" font-size="12" fill="#fff" opacity=".8">PIXELVAULT</text>
+</svg>

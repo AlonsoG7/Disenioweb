@@ -1,0 +1,30 @@
+@use "variables" as *;
+
+// Caja con fondo de panel, borde y esquinas redondeadas
+@mixin panel($pad: 1.5rem) {
+  background: $panel;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $pad;
+}
+
+// Rejilla automática: tantas columnas como quepan
+@mixin auto-grid($min: 220px) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax($min, 1fr));
+  gap: $gap;
+}
+
+// Media queries
+@mixin tablet {
+  @media (max-width: $bp-tablet) { @content; }
+}
+@mixin mobile {
+  @media (max-width: $bp-mobile) { @content; }
+}
+
+// Efecto al pasar el ratón por una tarjeta
+@mixin lift {
+  transition: transform .25s ease, border-color .25s ease;
+  &:hover { transform: translateY(-4px); border-color: $primary; }
+}

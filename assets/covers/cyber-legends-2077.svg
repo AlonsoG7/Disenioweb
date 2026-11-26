@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Portada de CYBER LEGENDS 2077">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#581c87"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient></defs>
+  <rect width="300" height="400" fill="url(#g)"/>
+  <circle cx="150" cy="150" r="75" fill="#c026d3" opacity=".8"/><g fill="#0b0f19"><rect x="40" y="170" width="40" height="160"/><rect x="85" y="130" width="50" height="200"/><rect x="140" y="190" width="35" height="140"/><rect x="180" y="110" width="45" height="220"/><rect x="230" y="160" width="40" height="170"/></g>
+  <rect y="330" width="300" height="70" fill="#000" opacity=".45"/>
+  <text x="150" y="360" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="700" font-size="22" fill="#fff" letter-spacing="2">CYBER LEGENDS</text>
+  <text x="150" y="388" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="600" font-size="18" fill="#f0abfc" letter-spacing="5">2077</text>
+  <text x="14" y="26" font-family="Arial,sans-serif" font-weight="700" font-size="12" fill="#fff" opacity=".8">PIXELVAULT</text>
+</svg>

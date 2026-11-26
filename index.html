@@ -1,47 +1,65 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-bs-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="PixelVault: catálogo de videojuegos y novedades para tus plataformas favoritas.">
-  <title>PixelVault · Inicio</title>
+  <meta name="description" content="PixelVault: tienda de videojuegos en clave digital y edición física para PC, PlayStation, Xbox y Nintendo Switch.">
+  <title>PixelVault · Tienda de videojuegos</title>
+  <link rel="icon" href="favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="header">
-  <div class="container navbar">
-    <a href="index.html" class="brand-logo" aria-label="PixelVault, inicio">Pixel<span>Vault</span></a>
-    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
-    <nav class="nav-links" aria-label="Navegación principal">
-      <a href="index.html" class="active">Inicio</a>
-      <a href="catalogo.html" class="">Catálogo</a>
-      <a href="contacto.html" class="btn btn-outline ">Contacto</a>
-    </nav>
-  </div>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="header sticky-top">
+  <nav class="navbar navbar-expand-lg" data-bs-theme="dark" aria-label="Navegación principal">
+    <div class="container">
+      <a href="index.html" class="navbar-brand brand-logo" aria-label="PixelVault, inicio">Pixel<span>Vault</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="producto.html">Juego destacado</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="pago.html">Carrito <span class="badge rounded-pill text-bg-primary cart-count" data-carrito>0</span></a></li>
+          <li class="nav-item"><a class="btn btn-outline" href="login.html">Entrar</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 </header>
-<main>
+<main id="contenido">
 <section class="hero">
   <div class="container hero-content">
     <div class="hero-text">
-      <p class="eyebrow">TU TIENDA DIGITAL DE VIDEOJUEGOS</p>
+      <p class="eyebrow">TU TIENDA DE VIDEOJUEGOS</p>
       <h1>Tu próxima aventura épica empieza aquí</h1>
-      <p>Explora novedades, preventas y ofertas para todas tus plataformas favoritas.</p>
+      <p>Novedades, preventas y ofertas para PC, PlayStation, Xbox y Switch. En clave digital al instante o en edición física a tu casa.</p>
       <div class="hero-actions">
         <a href="catalogo.html" class="btn btn-primary">Ver catálogo completo</a>
-        <a href="contacto.html" class="btn btn-secondary">Atención al cliente</a>
+        <a href="producto.html?id=cyber-legends-2077" class="btn btn-secondary">Ver Cyber Legends 2077</a>
       </div>
+      <ul class="hero-stats" aria-label="PixelVault en cifras">
+        <li><strong>+9</strong> juegos</li>
+        <li><strong>4</strong> plataformas</li>
+        <li><strong>4,7★</strong> valoración</li>
+      </ul>
     </div>
-    <div class="hero-card">
+    <a class="hero-card hero-card-link" href="producto.html?id=cyber-legends-2077">
       <span class="card-badge">Lanzamiento destacado</span>
+      <img class="hero-cover" src="assets/covers/cyber-legends-2077.svg" alt="Portada de Cyber Legends 2077" width="300" height="400">
       <h2>Cyber Legends 2077</h2>
-      <p>Sumérgete en un mundo futurista con exploración, tecnología y acción sin límites.</p>
-      <div class="hero-art" aria-hidden="true"><span>2077</span><i>✦</i></div>
-    </div>
+      <p>Mundo futurista con exploración, tecnología y acción sin límites.</p>
+      <p class="price">69,99 €</p>
+    </a>
   </div>
 </section>
+
 <!-- SLIDER DE IMÁGENES: se mueve solo con animaciones CSS (@keyframes slide-move). Sin JavaScript. -->
 <section class="slider-section section" aria-labelledby="slider-title">
   <div class="container">
@@ -69,16 +87,111 @@
     </div>
   </div>
 </section>
+
+<section class="section featured" aria-labelledby="dest-title">
+  <div class="container">
+    <div class="section-title"><h2 id="dest-title">Juegos más vendidos</h2><p>Lo que más está jugando nuestra comunidad este mes</p></div>
+    <div class="games-grid games-grid-4">
+  <article class="card game-card" data-plataforma="pc consola">
+    <a href="producto.html?id=cyber-legends-2077" class="game-cover"><img src="assets/covers/cyber-legends-2077.svg" alt="Portada de Cyber Legends 2077" width="300" height="400" loading="lazy"><span class="card-badge">Lanzamiento</span></a>
+    <div class="game-body">
+      <p class="platform-tag">PC / PS5 / Xbox Series · Acción en mundo abierto</p>
+      <h3><a href="producto.html?id=cyber-legends-2077">Cyber Legends 2077</a></h3>
+      <p class="rating" aria-label="Valoración 4.8 de 5">★ 4,8 <span>(2310 opiniones)</span></p>
+      <p>Mundo futurista con exploración, tecnología y acción sin límites.</p>
+      <div class="price-box"><span class="price">69,99 €</span></div>
+      <a href="producto.html?id=cyber-legends-2077" class="btn btn-primary btn-block">Ver detalles</a>
+    </div>
+  </article>
+  <article class="card game-card" data-plataforma="pc">
+    <a href="producto.html?id=chronos-odyssey" class="game-cover"><img src="assets/covers/chronos-odyssey.svg" alt="Portada de Chronos Odyssey" width="300" height="400" loading="lazy"><span class="card-badge">-50% Descuento</span></a>
+    <div class="game-body">
+      <p class="platform-tag">PC / Steam · Acción RPG</p>
+      <h3><a href="producto.html?id=chronos-odyssey">Chronos Odyssey</a></h3>
+      <p class="rating" aria-label="Valoración 4.7 de 5">★ 4,7 <span>(1284 opiniones)</span></p>
+      <p>Acción RPG multijugador con combates tácticos en tiempo real y mundos masivos.</p>
+      <div class="price-box"><span class="old-price">59,99 €</span><span class="price">29,99 €</span></div>
+      <a href="producto.html?id=chronos-odyssey" class="btn btn-primary btn-block">Ver detalles</a>
+    </div>
+  </article>
+  <article class="card game-card" data-plataforma="switch">
+    <a href="producto.html?id=mystic-garden" class="game-cover"><img src="assets/covers/mystic-garden.svg" alt="Portada de Mystic Garden" width="300" height="400" loading="lazy"><span class="card-badge">-20% Oferta</span></a>
+    <div class="game-body">
+      <p class="platform-tag">Nintendo Switch · Simulación relajante</p>
+      <h3><a href="producto.html?id=mystic-garden">Mystic Garden</a></h3>
+      <p class="rating" aria-label="Valoración 4.9 de 5">★ 4,9 <span>(1530 opiniones)</span></p>
+      <p>Cultiva un jardín mágico y conoce a los habitantes del bosque.</p>
+      <div class="price-box"><span class="old-price">24,99 €</span><span class="price">19,99 €</span></div>
+      <a href="producto.html?id=mystic-garden" class="btn btn-primary btn-block">Ver detalles</a>
+    </div>
+  </article>
+  <article class="card game-card" data-plataforma="pc consola">
+    <a href="producto.html?id=neon-drift" class="game-cover"><img src="assets/covers/neon-drift.svg" alt="Portada de Neon Drift" width="300" height="400" loading="lazy"><span class="card-badge">-30% Oferta</span></a>
+    <div class="game-body">
+      <p class="platform-tag">PC / PS5 · Carreras arcade</p>
+      <h3><a href="producto.html?id=neon-drift">Neon Drift</a></h3>
+      <p class="rating" aria-label="Valoración 4.3 de 5">★ 4,3 <span>(689 opiniones)</span></p>
+      <p>Carreras arcade nocturnas con derrapes imposibles y música synthwave.</p>
+      <div class="price-box"><span class="old-price">39,99 €</span><span class="price">27,99 €</span></div>
+      <a href="producto.html?id=neon-drift" class="btn btn-primary btn-block">Ver detalles</a>
+    </div>
+  </article>
+    </div>
+    <p class="center"><a href="catalogo.html" class="btn btn-outline">Ver los 9 juegos del catálogo</a></p>
+  </div>
+</section>
+
 <section class="services section">
   <div class="container">
     <div class="section-title"><h2>Nuestras plataformas</h2><p>Elige tu forma favorita de jugar</p></div>
     <div class="cards-grid">
-      <article class="card"><div class="card-icon">PC</div><h3>Juegos de PC</h3><p>Claves digitales para Steam, Epic Games Store y GOG.</p></article>
-      <article class="card"><div class="card-icon">PS</div><h3>PlayStation &amp; Xbox</h3><p>Títulos para PlayStation 5 y Xbox Series X/S.</p></article>
-      <article class="card"><div class="card-icon">NSW</div><h3>Nintendo Switch</h3><p>Aventuras portátiles y códigos digitales para tu eShop.</p></article>
+      <a class="card card-link" href="catalogo.html"><div class="card-icon">PC</div><h3>Juegos de PC</h3><p>Claves digitales para Steam, Epic Games Store y GOG.</p></a>
+      <a class="card card-link" href="catalogo.html"><div class="card-icon">PS</div><h3>PlayStation &amp; Xbox</h3><p>Títulos para PlayStation 5 y Xbox Series X/S.</p></a>
+      <a class="card card-link" href="catalogo.html"><div class="card-icon">NSW</div><h3>Nintendo Switch</h3><p>Aventuras portátiles, códigos de eShop y cartuchos.</p></a>
     </div>
   </div>
 </section>
+
+<section class="section physical" aria-labelledby="fisica-title">
+  <div class="container physical-box">
+    <img src="assets/covers/chronos-odyssey.svg" alt="Caja de la edición física de Chronos Odyssey" width="300" height="400" loading="lazy">
+    <div>
+      <p class="eyebrow">NUEVO · EDICIÓN FÍSICA</p>
+      <h2 id="fisica-title">Tu juego en caja, en casa en 24/48 h</h2>
+      <p>Además de la clave digital, ahora puedes pedir la edición física: caja, disco o cartucho, manual a color y póster de regalo.</p>
+      <ul class="check-list">
+        <li>Envío gratis a partir de 40 €</li>
+        <li>Devolución en 14 días</li>
+        <li>Seguimiento del pedido por correo</li>
+      </ul>
+      <a href="producto.html?id=chronos-odyssey" class="btn btn-primary">Ver Chronos Odyssey</a>
+    </div>
+  </div>
+</section>
+
+<section class="section why" aria-labelledby="why-title">
+  <div class="container">
+    <div class="section-title"><h2 id="why-title">¿Por qué comprar en PixelVault?</h2><p>Comprar juegos debe ser fácil y seguro</p></div>
+    <div class="perks-grid">
+      <div class="perk"><span class="perk-icon" aria-hidden="true">⚡</span><h3>Entrega al instante</h3><p>La clave llega a tu correo en menos de un minuto.</p></div>
+      <div class="perk"><span class="perk-icon" aria-hidden="true">💸</span><h3>Precios bajos</h3><p>Ofertas cada semana de hasta un 50%.</p></div>
+      <div class="perk"><span class="perk-icon" aria-hidden="true">🔒</span><h3>Pago seguro</h3><p>Tarjeta, PayPal o Bizum con cifrado.</p></div>
+      <div class="perk"><span class="perk-icon" aria-hidden="true">🎧</span><h3>Soporte 24/7</h3><p>Personas reales que te ayudan siempre.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section reviews" aria-labelledby="rev-title">
+  <div class="container">
+    <div class="section-title"><h2 id="rev-title">Lo que dicen nuestros jugadores</h2></div>
+    <div class="cards-grid">
+      <blockquote class="card review"><p class="rating" aria-label="5 de 5">★★★★★</p><p>“La clave de Chronos Odyssey me llegó al momento. Precio mucho mejor que en otras tiendas.”</p><footer>— Laura, PC</footer></blockquote>
+      <blockquote class="card review"><p class="rating" aria-label="5 de 5">★★★★★</p><p>“Pedí Mystic Garden en edición física para mi hija y llegó en un día, con póster.”</p><footer>— Marcos, Switch</footer></blockquote>
+      <blockquote class="card review"><p class="rating" aria-label="4 de 5">★★★★☆</p><p>“Tuve un problema con una clave y soporte lo resolvió en diez minutos.”</p><footer>— Sara, PS5</footer></blockquote>
+    </div>
+  </div>
+</section>
+
 <section class="multimedia section">
   <div class="container media-grid">
     <div class="media-copy"><p class="eyebrow">AMBIENTACIÓN</p><h2>Entra en modo gamer</h2><p>Escucha esta breve atmósfera electrónica original mientras exploras PixelVault. La reproducción comienza solo cuando pulses el botón.</p>
@@ -97,16 +210,72 @@
     </div>
   </div>
 </section>
+
+<section class="section newsletter" aria-labelledby="news-title">
+  <div class="container newsletter-box">
+    <div><h2 id="news-title">Recibe las ofertas antes que nadie</h2><p>Un correo a la semana. Sin spam. Te das de baja cuando quieras.</p></div>
+    <form class="newsletter-form" id="news-form">
+      <label for="news-email" class="visually-hidden">Tu correo electrónico</label>
+      <input type="email" id="news-email" name="email" placeholder="tu@email.com" autocomplete="email" required>
+      <button type="submit" class="btn btn-primary">Suscribirme</button>
+    </form>
+  </div>
+</section>
 </main>
 <footer class="footer">
-  <div class="container footer-content">
-    <div class="footer-info">
-      <p>© 2026 PixelVault. Todos los derechos reservados.</p>
-      <p class="cc-license">Proyecto académico. Recursos multimedia originales creados para esta práctica.</p>
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="index.html" class="brand-logo">Pixel<span>Vault</span></a>
+      <p>Tu tienda de videojuegos en clave digital y edición física.</p>
     </div>
-    <div class="footer-links"><a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a><a href="contacto.html">Contacto</a></div>
+    <nav class="footer-col" aria-label="Enlaces de la tienda">
+      <h2>Tienda</h2>
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="producto.html">Juego destacado</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <nav class="footer-col" aria-label="Enlaces de tu cuenta">
+      <h2>Mi cuenta</h2>
+      <a href="login.html">Iniciar sesión</a>
+      <a href="registro.html">Crear cuenta</a>
+      <a href="pago.html">Carrito y pago</a>
+    </nav>
+    <div class="footer-col">
+      <h2>Ayuda</h2>
+      <p>ayuda@pixelvault.com</p>
+      <p>Soporte 24 horas, todos los días</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 PixelVault · Proyecto académico</p>
+    <p class="cc-license">
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="license noopener" target="_blank">
+        <img src="https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png" alt="Licencia Creative Commons BY-NC-SA 4.0" width="88" height="31">
+      </a>
+      Este sitio se publica bajo licencia
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="license noopener" target="_blank">Creative Commons Atribución-NoComercial-CompartirIgual 4.0</a>.
+    </p>
   </div>
 </footer>
+<div class="modal fade" id="aviso" tabindex="-1" aria-labelledby="aviso-titulo" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0 pb-0">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body text-center pt-0">
+        <div class="modal-icon" aria-hidden="true">✔</div>
+        <h2 class="modal-title fs-4 mb-2" id="aviso-titulo">¡Hecho!</h2>
+        <p class="text-body-secondary mb-0" id="aviso-texto"></p>
+      </div>
+      <div class="modal-footer border-0 justify-content-center pb-4" id="aviso-botones">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Aceptar</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ficha del juego en PixelVault: precio, plataformas, características, requisitos y opiniones.">
+  <title>PixelVault · Chronos Odyssey</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="header sticky-top">
+  <nav class="navbar navbar-expand-lg" data-bs-theme="dark" aria-label="Navegación principal">
+    <div class="container">
+      <a href="index.html" class="navbar-brand brand-logo" aria-label="PixelVault, inicio">Pixel<span>Vault</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link active" href="producto.html" aria-current="page">Juego destacado</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="pago.html">Carrito <span class="badge rounded-pill text-bg-primary cart-count" data-carrito>0</span></a></li>
+          <li class="nav-item"><a class="btn btn-outline" href="login.html">Entrar</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="contenido">
+<div class="container">
+  <nav class="product-crumb" aria-label="Estás aquí"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Inicio</a></li><li class="breadcrumb-item"><a href="catalogo.html">Catálogo</a></li><li class="breadcrumb-item active" aria-current="page" data-campo="titulo">Chronos Odyssey</li></ol></nav>
+</div>
+
+<section class="section product" aria-labelledby="prod-title">
+  <div class="container product-grid">
+    <div class="product-media">
+      <img id="prod-cover" class="product-cover" src="assets/covers/chronos-odyssey.svg" alt="Portada de Chronos Odyssey" width="300" height="400">
+      <div class="product-thumbs" aria-label="Capturas del juego">
+        <img src="assets/slider/slide1.svg" alt="Captura: ciudad al atardecer" width="1200" height="500" loading="lazy">
+        <img src="assets/slider/slide3.svg" alt="Captura: jugando con mando" width="1200" height="500" loading="lazy">
+        <img src="assets/slider/slide4.svg" alt="Captura: personaje en pixel art" width="1200" height="500" loading="lazy">
+      </div>
+    </div>
+
+    <div class="product-info">
+      <span class="card-badge" data-campo="etiqueta">-50% Descuento</span>
+      <h1 id="prod-title" data-campo="titulo">Chronos Odyssey</h1>
+      <p class="platform-tag"><span data-campo="plataformas">PC / Steam</span> · <span data-campo="genero">Acción RPG</span> · <span data-campo="edad">PEGI 16</span></p>
+      <p class="rating">★ <span data-campo="nota">4,7</span> <span>(<span data-campo="opiniones">1284</span> opiniones)</span></p>
+      <p class="product-lead" data-campo="descripcion">Viaja entre épocas para reparar el reloj que sostiene el universo. Combina habilidades de cuatro clases, forma equipo con tus amigos y explora más de 40 horas de historia principal con mazmorras, jefes y misiones secundarias.</p>
+
+      <form class="buy-box" id="buy-form">
+        <fieldset class="format-choice">
+          <legend>Elige el formato</legend>
+          <label class="format-option"><input type="radio" name="formato" value="0" checked> <span><strong>Clave digital</strong><small>Llega a tu correo al momento</small></span></label>
+          <label class="format-option"><input type="radio" name="formato" value="5"> <span><strong>Edición física (+5 €)</strong><small>Caja, manual y póster · 24/48 h</small></span></label>
+        </fieldset>
+        <div class="buy-row">
+          <div class="price-box">
+            <span class="old-price" data-campo="precioAntes">59,99 €</span>
+            <span class="price price-big" id="precio-final">29,99 €</span>
+          </div>
+          <label class="qty">Cantidad <input type="number" name="cantidad" value="1" min="1" max="5"></label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Añadir al carrito</button>
+      </form>
+
+      <ul class="check-list" id="prod-puntos">
+        <li>Combates en tiempo real con pausa táctica</li>
+        <li>Cooperativo online hasta 4 jugadores</li>
+        <li>Más de 40 horas de historia</li>
+        <li>Mundo abierto con 5 épocas distintas</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section product-details" aria-labelledby="ficha-title">
+  <div class="container details-grid">
+    <div>
+      <h2 id="ficha-title">Ficha técnica</h2>
+      <table class="spec-table">
+        <caption class="sr-only">Datos del juego</caption>
+        <tbody>
+          <tr><th scope="row">Estudio</th><td data-campo="estudio">Hourglass Studio</td></tr>
+          <tr><th scope="row">Lanzamiento</th><td data-campo="lanzamiento">12/03/2026</td></tr>
+          <tr><th scope="row">Plataformas</th><td data-campo="plataformas">PC / Steam</td></tr>
+          <tr><th scope="row">Jugadores</th><td data-campo="jugadores">1-4 (online)</td></tr>
+          <tr><th scope="row">Idiomas</th><td data-campo="idiomas">Español, inglés, francés</td></tr>
+          <tr><th scope="row">Edad</th><td data-campo="edad">PEGI 16</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h2>Preguntas frecuentes</h2>
+      <!-- Acordeón de Bootstrap: solo una pregunta abierta a la vez -->
+      <div class="accordion" id="faq">
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">¿Cómo activo la clave digital?</button></h3>
+          <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faq"><div class="accordion-body">Copia la clave del correo y pégala en la tienda de tu plataforma (Steam, PlayStation Store, Microsoft Store o eShop).</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">¿Cuánto tarda la edición física?</button></h3>
+          <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Entre 24 y 48 horas en España peninsular. El envío es gratis a partir de 40 €.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">¿Puedo devolver el juego?</button></h3>
+          <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Sí. La edición física tiene 14 días de devolución si la caja está sin abrir. Las claves no usadas también.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section reviews" aria-labelledby="op-title">
+  <div class="container">
+    <div class="section-title"><h2 id="op-title">Opiniones de jugadores</h2></div>
+    <div class="cards-grid">
+      <blockquote class="card review"><p class="rating" aria-label="5 de 5">★★★★★</p><p>“Muy divertido en cooperativo. La historia engancha desde el principio.”</p><footer>— Iván</footer></blockquote>
+      <blockquote class="card review"><p class="rating" aria-label="4 de 5">★★★★☆</p><p>“Gráficos preciosos. La edición física trae un póster muy chulo.”</p><footer>— Nerea</footer></blockquote>
+      <blockquote class="card review"><p class="rating" aria-label="5 de 5">★★★★★</p><p>“Clave recibida al instante y activada sin problemas.”</p><footer>— Pablo</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="section related" aria-labelledby="rel-title">
+  <div class="container">
+    <div class="section-title"><h2 id="rel-title">También te puede gustar</h2></div>
+    <div class="related-grid" id="related"></div>
+    <p class="center"><a href="catalogo.html" class="btn btn-outline">Volver al catálogo</a></p>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="index.html" class="brand-logo">Pixel<span>Vault</span></a>
+      <p>Tu tienda de videojuegos en clave digital y edición física.</p>
+    </div>
+    <nav class="footer-col" aria-label="Enlaces de la tienda">
+      <h2>Tienda</h2>
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="producto.html">Juego destacado</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <nav class="footer-col" aria-label="Enlaces de tu cuenta">
+      <h2>Mi cuenta</h2>
+      <a href="login.html">Iniciar sesión</a>
+      <a href="registro.html">Crear cuenta</a>
+      <a href="pago.html">Carrito y pago</a>
+    </nav>
+    <div class="footer-col">
+      <h2>Ayuda</h2>
+      <p>ayuda@pixelvault.com</p>
+      <p>Soporte 24 horas, todos los días</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 PixelVault · Proyecto académico</p>
+    <p class="cc-license">
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="license noopener" target="_blank">
+        <img src="https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png" alt="Licencia Creative Commons BY-NC-SA 4.0" width="88" height="31">
+      </a>
+      Este sitio se publica bajo licencia
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="license noopener" target="_blank">Creative Commons Atribución-NoComercial-CompartirIgual 4.0</a>.
+    </p>
+  </div>
+</footer>
+<div class="modal fade" id="aviso" tabindex="-1" aria-labelledby="aviso-titulo" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0 pb-0">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body text-center pt-0">
+        <div class="modal-icon" aria-hidden="true">✔</div>
+        <h2 class="modal-title fs-4 mb-2" id="aviso-titulo">¡Hecho!</h2>
+        <p class="text-body-secondary mb-0" id="aviso-texto"></p>
+      </div>
+      <div class="modal-footer border-0 justify-content-center pb-4" id="aviso-botones">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Aceptar</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="juegos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

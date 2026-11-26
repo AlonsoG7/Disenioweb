@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Inicia sesión en PixelVault para ver tus claves, tus pedidos y tu lista de deseos.">
+  <title>PixelVault · Iniciar sesión</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="header sticky-top">
+  <nav class="navbar navbar-expand-lg" data-bs-theme="dark" aria-label="Navegación principal">
+    <div class="container">
+      <a href="index.html" class="navbar-brand brand-logo" aria-label="PixelVault, inicio">Pixel<span>Vault</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="producto.html">Juego destacado</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="pago.html">Carrito <span class="badge rounded-pill text-bg-primary cart-count" data-carrito>0</span></a></li>
+          <li class="nav-item"><a class="btn btn-outline active" href="login.html">Entrar</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="contenido">
+<section class="auth-section"><div class="container">
+  <div class="auth-card row g-0">
+    <!-- Columna decorativa: se oculta en móvil con d-none d-md-flex (Bootstrap) -->
+    <div class="col-md-5 auth-side d-none d-md-flex">
+      <img src="assets/covers/cyber-legends-2077.svg" alt="" width="300" height="400">
+      <h2>Vuelve a tu biblioteca de juegos</h2>
+      <p>Mira tus claves, sigue tus pedidos y guarda tu lista de deseos.</p>
+      <ul class="check-list mb-0">
+        <li>Claves siempre a mano</li>
+        <li>Ofertas solo para socios</li>
+        <li>Pago en un clic</li>
+      </ul>
+    </div>
+    <div class="col-md-7 auth-form">
+      <nav aria-label="Estás aquí"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Inicio</a></li><li class="breadcrumb-item active" aria-current="page">Iniciar sesión</li></ol></nav>
+      <h1>Iniciar sesión</h1>
+      <p class="text-body-secondary mb-4">¿No tienes cuenta? <a href="registro.html">Regístrate gratis</a></p>
+
+      <form id="login-form" class="needs-validation" novalidate>
+        <div class="form-floating mb-3">
+          <input type="email" class="form-control" id="login-email" name="email" placeholder="tu@email.com" autocomplete="email" required>
+          <label for="login-email">Correo electrónico</label>
+          <div class="invalid-feedback">Escribe un correo válido.</div>
+        </div>
+        <div class="form-floating mb-3">
+          <input type="password" class="form-control" id="login-pass" name="password" placeholder="Contraseña" autocomplete="current-password" minlength="6" required>
+          <label for="login-pass">Contraseña</label>
+          <div class="invalid-feedback">La contraseña tiene al menos 6 caracteres.</div>
+        </div>
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-4">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="recordar" name="recordar">
+            <label class="form-check-label" for="recordar">Recordarme</label>
+          </div>
+          <a href="contacto.html" class="small" data-bs-toggle="tooltip" data-bs-title="Escríbenos y te ayudamos a recuperarla">¿Olvidaste la contraseña?</a>
+        </div>
+        <button class="btn btn-primary w-100 py-2" type="submit">Entrar</button>
+      </form>
+
+      <div class="or-line">o entra con</div>
+      <div class="d-flex gap-2 flex-wrap">
+        <button type="button" class="btn btn-outline-light flex-fill" data-social="Steam">Steam</button>
+        <button type="button" class="btn btn-outline-light flex-fill" data-social="PlayStation">PlayStation</button>
+        <button type="button" class="btn btn-outline-light flex-fill" data-social="Xbox">Xbox</button>
+      </div>
+      <p class="media-note mt-3 mb-0">Demo académica: no se guarda ninguna contraseña.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="index.html" class="brand-logo">Pixel<span>Vault</span></a>
+      <p>Tu tienda de videojuegos en clave digital y edición física.</p>
+    </div>
+    <nav class="footer-col" aria-label="Enlaces de la tienda">
+      <h2>Tienda</h2>
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="producto.html">Juego destacado</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <nav class="footer-col" aria-label="Enlaces de tu cuenta">
+      <h2>Mi cuenta</h2>
+      <a href="login.html">Iniciar sesión</a>
+      <a href="registro.html">Crear cuenta</a>
+      <a href="pago.html">Carrito y pago</a>
+    </nav>
+    <div class="footer-col">
+      <h2>Ayuda</h2>
+      <p>ayuda@pixelvault.com</p>
+      <p>Soporte 24 horas, todos los días</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 PixelVault · Proyecto académico</p>
+    <p class="cc-license">
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="license noopener" target="_blank">
+        <img src="https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png" alt="Licencia Creative Commons BY-NC-SA 4.0" width="88" height="31">
+      </a>
+      Este sitio se publica bajo licencia
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="license noopener" target="_blank">Creative Commons Atribución-NoComercial-CompartirIgual 4.0</a>.
+    </p>
+  </div>
+</footer>
+<div class="modal fade" id="aviso" tabindex="-1" aria-labelledby="aviso-titulo" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0 pb-0">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body text-center pt-0">
+        <div class="modal-icon" aria-hidden="true">✔</div>
+        <h2 class="modal-title fs-4 mb-2" id="aviso-titulo">¡Hecho!</h2>
+        <p class="text-body-secondary mb-0" id="aviso-texto"></p>
+      </div>
+      <div class="modal-footer border-0 justify-content-center pb-4" id="aviso-botones">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Aceptar</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "pixelvault",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tienda de videojuegos PixelVault - Diseño de Interfaces Web",
+  "scripts": {
+    "sass": "sass scss/main.scss styles.css --load-path=node_modules --no-source-map --style=compressed --quiet-deps",
+    "sass:watch": "sass --watch scss/main.scss styles.css --load-path=node_modules --no-source-map --quiet-deps"
+  },
+  "devDependencies": {
+    "bootstrap": "5.3.3",
+    "sass": "1.80.6"
+  }
+}

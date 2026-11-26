@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Portada de SHADOW REALM">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f1d38"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient></defs>
+  <rect width="300" height="400" fill="url(#g)"/>
+  <path d="M60 320 V160 a90 90 0 0 1 180 0 V320 Z" fill="#111" stroke="#7f1d1d" stroke-width="6"/><circle cx="125" cy="200" r="9" fill="#ef4444"/><circle cx="175" cy="200" r="9" fill="#ef4444"/>
+  <rect y="330" width="300" height="70" fill="#000" opacity=".45"/>
+  <text x="150" y="360" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="700" font-size="28" fill="#fff" letter-spacing="2">SHADOW</text>
+  <text x="150" y="388" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="600" font-size="18" fill="#ef4444" letter-spacing="5">REALM</text>
+  <text x="14" y="26" font-family="Arial,sans-serif" font-weight="700" font-size="12" fill="#fff" opacity=".8">PIXELVAULT</text>
+</svg>

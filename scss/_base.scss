@@ -1,0 +1,185 @@
+ :root {
+  --primary:#7c3aed; --primary-hover:#6d28d9; --dark:#0b0f19;
+  --panel:#1e293b; --text:#cbd5e1; --muted:#94a3b8; --white:#fff;
+  --border:#334155; --font-main:'Poppins',sans-serif; --transition:all .25s ease;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-main);color:var(--text);background:var(--dark);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.container{width:min(1100px,90%);margin-inline:auto}
+.section{padding:5rem 0}
+.btn{display:inline-block;padding:.75rem 1.4rem;border:2px solid transparent;border-radius:7px;font-weight:600;font-size:.93rem;cursor:pointer;transition:var(--transition)}
+.btn-primary{background:var(--primary);color:var(--white)}
+.btn-primary:hover{background:var(--primary-hover);transform:translateY(-2px)}
+.btn-secondary{background:var(--panel);border-color:var(--border);color:var(--white)}
+.btn-secondary:hover{border-color:var(--primary)}
+.btn-outline{border-color:var(--primary);color:var(--white)}
+.btn-outline:hover,.btn-outline.active{background:var(--primary);color:var(--white)}
+.btn-block{width:100%}
+.header{position:sticky;top:0;z-index:10;background:#0f172a;border-bottom:1px solid var(--border)}
+.navbar{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand-logo{font-size:1.4rem;font-weight:700;color:var(--white)}
+.brand-logo span{color:#a78bfa}
+.nav-links{display:flex;align-items:center;gap:1.5rem}
+.nav-links a{font-size:.94rem;transition:var(--transition)}
+.nav-links a:hover,.nav-links a.active:not(.btn){color:#a78bfa}
+.menu-toggle{display:none;background:transparent;color:var(--white);border:1px solid var(--border);border-radius:6px;padding:.4rem .7rem;font-size:1.2rem}
+.hero{padding:5rem 0;background:radial-gradient(ellipse at 80% 30%,#31205a 0,transparent 42%),#0f172a}
+.hero-content{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:3rem}
+.eyebrow{color:#a78bfa;font-size:.76rem;font-weight:700;letter-spacing:.13em;margin-bottom:.8rem}
+.hero-text h1{font-size:clamp(2rem,4vw,3.2rem);line-height:1.15;color:var(--white);margin-bottom:1rem}
+.hero-text>p:not(.eyebrow){font-size:1.08rem;color:var(--muted);margin-bottom:1.8rem;max-width:600px}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
+.hero-card,.card,.contact-box,.media-copy{background:var(--panel);border:1px solid var(--border);border-radius:12px}
+.hero-card{padding:2.3rem;box-shadow:0 16px 40px #0005}
+.card-badge{display:inline-block;padding:.25rem .75rem;background:#7c3aed33;color:#c4b5fd;font-size:.78rem;font-weight:600;border-radius:20px;margin-bottom:1rem}
+.hero-card h2,.card h2,.card h3{color:var(--white);margin-bottom:.5rem;font-size:1.25rem}
+.hero-art{height:135px;margin-top:1.5rem;border-radius:9px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:linear-gradient(120deg,#1e1b4b,#581c87,#0f172a)}
+.hero-art span{font-size:3.6rem;font-weight:700;color:#fff8;letter-spacing:.08em}
+.hero-art i{position:absolute;right:15%;top:15%;font-size:2rem;color:#ddd6fe}
+.section-title,.page-header{text-align:center;margin-bottom:3rem}
+.section-title h2,.page-header h1{font-size:2rem;color:var(--white)}
+.section-title p,.page-header p{color:var(--muted)}
+.cards-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.card{padding:2rem;transition:var(--transition);min-width:0}
+.card:hover{border-color:var(--primary);transform:translateY(-4px)}
+.card-icon{width:45px;height:45px;display:grid;place-items:center;background:var(--primary);color:#fff;border-radius:8px;font-size:.82rem;font-weight:700;margin-bottom:1rem}
+.page-header{padding:4rem 0 2rem;background:#0f172a;border-bottom:1px solid var(--border);margin-bottom:0}
+.catalog-section{padding-top:4rem}
+.platform-tag{font-size:.8rem;color:#c4b5fd;font-weight:600;margin-bottom:.75rem}
+.price-box{display:flex;align-items:center;gap:.75rem;margin-top:1.5rem}
+.old-price{color:#64748b;text-decoration:line-through;font-size:.9rem}
+.price{font-size:1.25rem;color:var(--white);font-weight:700}
+.contact-box{display:grid;grid-template-columns:1fr 1fr;gap:3rem;padding:3rem}
+.contact-info h1{font-size:1.8rem;color:var(--white);margin-bottom:1rem}
+.contact-info>p:not(.eyebrow){color:var(--muted);margin-bottom:2rem}
+.info-item{margin-bottom:1rem}
+.contact-form{display:flex;flex-direction:column;gap:1rem;min-width:0}
+.form-group{display:flex;flex-direction:column;gap:.4rem}
+.form-group label{font-size:.9rem;font-weight:600;color:var(--white)}
+.form-group input,.form-group textarea{width:100%;padding:.8rem;border:1px solid var(--border);border-radius:6px;font:inherit;font-size:.94rem;background:#0b0f19;color:var(--white);outline:none;transition:var(--transition)}
+.form-group input:focus,.form-group textarea:focus{border-color:var(--primary);box-shadow:0 0 0 3px #7c3aed30}
+.form-group textarea{resize:vertical}
+.multimedia{background:#0f172a}
+.media-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.media-copy{padding:1.7rem;min-width:0}
+.media-copy h2{font-size:1.35rem;color:var(--white);margin-bottom:.5rem}
+.media-copy p:not(.eyebrow){color:var(--muted);margin-bottom:1rem}
+audio,video{display:block;width:100%;max-width:100%;margin-top:1rem;border-radius:8px}
+video{aspect-ratio:16/9;background:#080b12;object-fit:cover}
+.media-note{font-size:.78rem;color:#94a3b8;margin-top:.7rem}
+.footer{padding:2rem 0;border-top:1px solid var(--border);color:#94a3b8;font-size:.82rem}
+.footer-content{display:flex;justify-content:space-between;align-items:center;gap:1.5rem}
+.footer-info{display:flex;flex-direction:column;gap:.25rem}
+.footer-links{display:flex;gap:1rem;flex-wrap:wrap}
+.footer-links a:hover{color:#fff}
+:focus-visible{outline:3px solid #c4b5fd;outline-offset:3px}
+
+/* ============ PRÁCTICA 7 · ANIMACIONES ============ */
+
+/* 1. SLIDER DE IMÁGENES SOLO CON CSS
+   La pista mide el 400% (4 diapositivas). La animación slide-move la desplaza
+   un 25% cada vez. Cada diapositiva dura 5 s: 4 s quieta y 1 s moviéndose. */
+.slider-section{padding-bottom:2rem}
+.slider{position:relative;overflow:hidden;border-radius:14px;border:1px solid var(--border);box-shadow:0 18px 45px #0006}
+.slider-track{display:flex;width:400%;animation:slide-move 20s ease-in-out infinite}
+.slide{width:25%;position:relative}
+.slide img{display:block;width:100%;height:auto;aspect-ratio:12/5;object-fit:cover}
+.slide figcaption{position:absolute;inset:auto auto 0 0;padding:2rem 2.2rem;max-width:520px;background:linear-gradient(90deg,#0b0f19ee,#0b0f1900);height:100%;display:flex;flex-direction:column;justify-content:flex-end}
+.slide h3{font-size:clamp(1.3rem,3vw,2rem);color:var(--white);line-height:1.2}
+.slide figcaption p{color:var(--text)}
+.slide .card-badge{align-self:flex-start}
+/* Pausa al pasar el ratón o al enfocar con el teclado */
+.slider:hover .slider-track,.slider:focus-within .slider-track,
+.slider:hover .slider-dots span,.slider:focus-within .slider-dots span{animation-play-state:paused}
+@keyframes slide-move{
+  0%,20%{transform:translateX(0)}
+  25%,45%{transform:translateX(-25%)}
+  50%,70%{transform:translateX(-50%)}
+  75%,95%{transform:translateX(-75%)}
+  100%{transform:translateX(0)}
+}
+/* Puntos: cada uno se ilumina en su turno con la misma duración y un retraso */
+.slider-dots{position:absolute;bottom:1rem;right:1.2rem;display:flex;gap:.5rem}
+.slider-dots span{width:10px;height:10px;border-radius:50%;background:#ffffff55;animation:dot-on 20s infinite}
+.slider-dots span:nth-child(2){animation-delay:5s}
+.slider-dots span:nth-child(3){animation-delay:10s}
+.slider-dots span:nth-child(4){animation-delay:15s}
+@keyframes dot-on{
+  0%,22%{background:#a78bfa;transform:scale(1.35)}
+  25%,100%{background:#ffffff55;transform:scale(1)}
+}
+
+/* 2. ANIMACIONES EN ELEMENTOS DE LA PÁGINA */
+/* a) Entrada del hero: los textos suben y aparecen uno tras otro */
+.hero-text>*{opacity:0;animation:fade-up .7s ease-out forwards}
+.hero-text>*:nth-child(2){animation-delay:.15s}
+.hero-text>*:nth-child(3){animation-delay:.3s}
+.hero-text>*:nth-child(4){animation-delay:.45s}
+.hero-card{animation:fade-up .8s .3s ease-out both}
+@keyframes fade-up{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+
+/* b) El fondo del cartel 2077 cambia de color poco a poco y la estrella parpadea */
+.hero-art{background-size:250% 250%;animation:gradient-shift 8s ease-in-out infinite alternate}
+@keyframes gradient-shift{from{background-position:0% 50%}to{background-position:100% 50%}}
+.hero-art i{animation:twinkle 2.4s ease-in-out infinite}
+@keyframes twinkle{
+  0%,100%{opacity:.4;transform:scale(.8) rotate(0)}
+  50%{opacity:1;transform:scale(1.25) rotate(90deg);text-shadow:0 0 14px #c4b5fd}
+}
+
+/* c) La etiqueta "Lanzamiento destacado" late con un brillo suave */
+.hero-card .card-badge{animation:badge-glow 2s ease-in-out infinite}
+@keyframes badge-glow{50%{box-shadow:0 0 0 6px #7c3aed22,0 0 18px #a78bfa66}}
+
+/* d) Botón principal: un reflejo de luz lo cruza al pasar el ratón */
+.btn-primary{position:relative;overflow:hidden}
+.btn-primary::after{content:"";position:absolute;inset:0;left:-75%;width:50%;background:linear-gradient(120deg,transparent,#ffffff66,transparent);transform:skewX(-20deg)}
+.btn-primary:hover::after{animation:shine .7s ease-out}
+@keyframes shine{to{left:130%}}
+
+/* e) Tarjetas de plataformas: el icono da un pequeño salto al pasar el ratón */
+.card:hover .card-icon{animation:icon-bounce .6s ease}
+@keyframes icon-bounce{
+  0%,100%{transform:translateY(0)}
+  30%{transform:translateY(-10px) rotate(-8deg)}
+  60%{transform:translateY(-4px) rotate(5deg)}
+}
+
+/* Accesibilidad: si el usuario pide menos movimiento, se quitan las animaciones
+   y el slider pasa a deslizarse a mano con scroll. */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hero-text>*{opacity:1}
+  .slider{overflow-x:auto;scroll-snap-type:x mandatory}
+  .slide{scroll-snap-align:start}
+  .slider-dots{display:none}
+}
+
+/* EJEMPLO RESPONSIVE 1: tablet. Dos columnas pasan a una en hero y multimedia. */
+@media(max-width:900px){
+  .hero-content{grid-template-columns:1fr 1fr;gap:1.5rem}
+  .contact-box{gap:1.5rem;padding:2rem}
+  .cards-grid{gap:1rem}
+}
+/* EJEMPLO RESPONSIVE 2: móvil. Menú compacto y tarjetas apiladas. */
+@media(max-width:680px){
+  .navbar{min-height:64px;flex-wrap:wrap;padding:.7rem 0}
+  .menu-toggle{display:block}
+  .nav-links{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:.4rem;padding:.5rem 0 1rem}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.55rem;text-align:center}
+  .hero{padding:3.2rem 0}
+  .hero-content,.cards-grid,.contact-box,.media-grid{grid-template-columns:1fr}
+  .hero-text h1{font-size:2.15rem}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-actions .btn{text-align:center}
+  .section{padding:3.2rem 0}
+  .contact-box{padding:1.4rem}
+  .section-title{margin-bottom:2rem}
+  .footer-content{flex-direction:column;text-align:center}
+  .footer-links{justify-content:center}
+  .slide img{aspect-ratio:4/3}
+  .slide figcaption{padding:1.2rem;max-width:100%}
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Portada de NEON DRIFT">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#be185d"/><stop offset="1" stop-color="#0c0a09"/></linearGradient></defs>
+  <rect width="300" height="400" fill="url(#g)"/>
+  <path d="M0 330 L150 150 L300 330 Z" fill="#111827"/><line x1="150" y1="160" x2="150" y2="330" stroke="#fde047" stroke-width="5" stroke-dasharray="18 14"/><rect x="105" y="250" width="90" height="40" rx="10" fill="#22d3ee"/><circle cx="120" cy="292" r="10" fill="#0c0a09"/><circle cx="180" cy="292" r="10" fill="#0c0a09"/>
+  <rect y="330" width="300" height="70" fill="#000" opacity=".45"/>
+  <text x="150" y="360" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="700" font-size="28" fill="#fff" letter-spacing="2">NEON</text>
+  <text x="150" y="388" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="600" font-size="18" fill="#22d3ee" letter-spacing="5">DRIFT</text>
+  <text x="14" y="26" font-family="Arial,sans-serif" font-weight="700" font-size="12" fill="#fff" opacity=".8">PIXELVAULT</text>
+</svg>

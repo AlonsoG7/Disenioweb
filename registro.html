@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Crea tu cuenta gratis en PixelVault y consigue ofertas exclusivas.">
+  <title>PixelVault · Crear cuenta</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="header sticky-top">
+  <nav class="navbar navbar-expand-lg" data-bs-theme="dark" aria-label="Navegación principal">
+    <div class="container">
+      <a href="index.html" class="navbar-brand brand-logo" aria-label="PixelVault, inicio">Pixel<span>Vault</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="producto.html">Juego destacado</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="pago.html">Carrito <span class="badge rounded-pill text-bg-primary cart-count" data-carrito>0</span></a></li>
+          <li class="nav-item"><a class="btn btn-outline active" href="login.html">Entrar</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="contenido">
+<section class="auth-section"><div class="container">
+  <div class="auth-card row g-0">
+    <div class="col-lg-4 auth-side d-none d-lg-flex">
+      <img src="assets/covers/mystic-garden.svg" alt="" width="300" height="400">
+      <h2>Únete a PixelVault</h2>
+      <p>Crear tu cuenta es gratis y tardas un minuto.</p>
+      <ul class="check-list mb-0">
+        <li>-10% en tu primera compra</li>
+        <li>Avisos de preventas</li>
+        <li>Historial de pedidos</li>
+      </ul>
+    </div>
+    <div class="col-lg-8 auth-form">
+      <nav aria-label="Estás aquí"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Inicio</a></li><li class="breadcrumb-item active" aria-current="page">Crear cuenta</li></ol></nav>
+      <h1>Crear cuenta</h1>
+      <p class="text-body-secondary mb-4">¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+
+      <!-- Formulario con la rejilla de Bootstrap (row / col-md-6) y validación -->
+      <form id="registro-form" class="row g-3 needs-validation" novalidate>
+        <div class="col-md-6">
+          <label for="reg-nombre" class="form-label">Nombre</label>
+          <input type="text" class="form-control" id="reg-nombre" name="nombre" autocomplete="given-name" required>
+          <div class="invalid-feedback">Escribe tu nombre.</div>
+        </div>
+        <div class="col-md-6">
+          <label for="reg-apellidos" class="form-label">Apellidos</label>
+          <input type="text" class="form-control" id="reg-apellidos" name="apellidos" autocomplete="family-name" required>
+          <div class="invalid-feedback">Escribe tus apellidos.</div>
+        </div>
+        <div class="col-md-6">
+          <label for="reg-usuario" class="form-label">Nombre de jugador</label>
+          <div class="input-group has-validation">
+            <span class="input-group-text">@</span>
+            <input type="text" class="form-control" id="reg-usuario" name="usuario" pattern="[A-Za-z0-9_]{3,16}" autocomplete="username" aria-describedby="usuario-ayuda" required>
+            <div class="invalid-feedback">De 3 a 16 letras, números o _.</div>
+          </div>
+          <div id="usuario-ayuda" class="form-text">Así te verán los demás jugadores.</div>
+        </div>
+        <div class="col-md-6">
+          <label for="reg-email" class="form-label">Correo electrónico</label>
+          <input type="email" class="form-control" id="reg-email" name="email" placeholder="tu@email.com" autocomplete="email" required>
+          <div class="invalid-feedback">Escribe un correo válido.</div>
+        </div>
+        <div class="col-md-6">
+          <label for="reg-pass" class="form-label">Contraseña</label>
+          <input type="password" class="form-control" id="reg-pass" name="password" minlength="8" autocomplete="new-password" aria-describedby="fuerza-texto" required>
+          <div class="progress mt-2" role="progressbar" aria-label="Seguridad de la contraseña" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" style="height:6px">
+            <div class="progress-bar" id="fuerza-barra" style="width:0%"></div>
+          </div>
+          <div id="fuerza-texto" class="form-text">Mínimo 8 caracteres.</div>
+          <div class="invalid-feedback">Mínimo 8 caracteres.</div>
+        </div>
+        <div class="col-md-6">
+          <label for="reg-pass2" class="form-label">Repite la contraseña</label>
+          <input type="password" class="form-control" id="reg-pass2" name="password2" autocomplete="new-password" required>
+          <div class="invalid-feedback">Las contraseñas no son iguales.</div>
+        </div>
+        <div class="col-md-6">
+          <label for="reg-nacimiento" class="form-label">Fecha de nacimiento</label>
+          <input type="date" class="form-control" id="reg-nacimiento" name="nacimiento" autocomplete="bday" required>
+          <div class="invalid-feedback">Indica tu fecha de nacimiento.</div>
+        </div>
+        <div class="col-md-6">
+          <label for="reg-plataforma" class="form-label">Plataforma favorita</label>
+          <select class="form-select" id="reg-plataforma" name="plataforma" required>
+            <option value="" selected disabled>Elige una…</option>
+            <option>PC</option>
+            <option>PlayStation 5</option>
+            <option>Xbox Series</option>
+            <option>Nintendo Switch</option>
+          </select>
+          <div class="invalid-feedback">Elige una plataforma.</div>
+        </div>
+        <div class="col-12">
+          <div class="form-check form-switch">
+            <input class="form-check-input" type="checkbox" role="switch" id="reg-news" name="newsletter" checked>
+            <label class="form-check-label" for="reg-news">Quiero recibir ofertas por correo</label>
+          </div>
+          <div class="form-check mt-2">
+            <input class="form-check-input" type="checkbox" id="reg-terminos" name="terminos" required>
+            <label class="form-check-label" for="reg-terminos">Acepto las condiciones de uso y la política de privacidad</label>
+            <div class="invalid-feedback">Tienes que aceptar las condiciones.</div>
+          </div>
+        </div>
+        <div class="col-12">
+          <button class="btn btn-primary w-100 py-2" type="submit">Crear mi cuenta</button>
+          <p class="media-note mt-3 mb-0">Demo académica: los datos no se envían a ningún servidor.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="index.html" class="brand-logo">Pixel<span>Vault</span></a>
+      <p>Tu tienda de videojuegos en clave digital y edición física.</p>
+    </div>
+    <nav class="footer-col" aria-label="Enlaces de la tienda">
+      <h2>Tienda</h2>
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="producto.html">Juego destacado</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <nav class="footer-col" aria-label="Enlaces de tu cuenta">
+      <h2>Mi cuenta</h2>
+      <a href="login.html">Iniciar sesión</a>
+      <a href="registro.html">Crear cuenta</a>
+      <a href="pago.html">Carrito y pago</a>
+    </nav>
+    <div class="footer-col">
+      <h2>Ayuda</h2>
+      <p>ayuda@pixelvault.com</p>
+      <p>Soporte 24 horas, todos los días</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 PixelVault · Proyecto académico</p>
+    <p class="cc-license">
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="license noopener" target="_blank">
+        <img src="https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png" alt="Licencia Creative Commons BY-NC-SA 4.0" width="88" height="31">
+      </a>
+      Este sitio se publica bajo licencia
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="license noopener" target="_blank">Creative Commons Atribución-NoComercial-CompartirIgual 4.0</a>.
+    </p>
+  </div>
+</footer>
+<div class="modal fade" id="aviso" tabindex="-1" aria-labelledby="aviso-titulo" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0 pb-0">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body text-center pt-0">
+        <div class="modal-icon" aria-hidden="true">✔</div>
+        <h2 class="modal-title fs-4 mb-2" id="aviso-titulo">¡Hecho!</h2>
+        <p class="text-body-secondary mb-0" id="aviso-texto"></p>
+      </div>
+      <div class="modal-footer border-0 justify-content-center pb-4" id="aviso-botones">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Aceptar</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
